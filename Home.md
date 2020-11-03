@@ -26,3 +26,9 @@ Welcome to the Stork-design-gtkwialog wiki!
 ![рис: 4](https://github.com/motherZhenya/Stork-design-gtkwialog/blob/main/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0_04.png)
 
 ![](https://github.com/motherZhenya/Stork-design-gtkwialog/blob/main/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0_05.png)
+
+
+***Скачать Stork design Если из этих скриншотов вам стало интересно узнать больше, вы можете скачать бета-версию Stork design, чтобы попробовать на своем оборудовании и составить свое собственное мнение.
+
+ [Скачать:](https://yadi.sk/d/SLQojfvIuXztfg)
+
